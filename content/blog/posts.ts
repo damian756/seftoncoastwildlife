@@ -58,6 +58,139 @@ export const BLOG_CATEGORIES: Record<BlogCategory, { label: string; description:
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "january-wildlife-sefton-coast",
+    category: "seasonal-watching",
+    categoryLabel: "Seasonal Watching",
+    title: "January Wildlife on the Sefton Coast: What to Look For",
+    date: "2026-12-20",
+    metaDescription: "January on the Sefton Coast: wader roosts at high tide, geese and wigeon on the Ribble, egrets and twite in Southport, and where to go this month.",
+    heroLocalSrc: "/images/reserves/marshside/halfway-viewpoint.jpg",
+    heroAlt: "A person with a camera and a dog at the RSPB Halfway Viewpoint at Marshside, looking out over flooded marsh under a cloudy sky",
+    intro: "January is midwinter on the Sefton Coast. Sefton Council's nature calendar notes that the days are already lengthening, but the coast still holds its winter birds. Waders crowd onto the shore at high tide, and geese and wigeon feed on the Ribble marshes. Most reptiles and amphibians are hibernating. This guide sets out what to look for this month and where to go, with the source for each.",
+    sections: [
+      {
+        heading: "Wader Roosts on the Shore",
+        body: [
+          "Sefton Council's nature calendar says the winter roosts of Knot, godwits, Sanderling and Dunlin are well established on the coast by December, and that the roosts of waders and gulls are still large in February. January sits between the two. The Sefton Coast SSSI citation records internationally important numbers of Grey Plover, Knot, Sanderling and Bar-tailed Godwit on this shore in winter, with Oystercatcher and Dunlin in nationally important numbers.",
+          "The roosts form as the rising tide covers the sand and mud where the birds feed. The council names the shore between Ainsdale and Birkdale as the place where the winter roosts begin to build in October. Its January entry adds that stormy weather can bring more food for birds on the shoreline.",
+          "Cold days are hard on them. The council says the roosts are highly susceptible to disturbance at high tide and in bad weather, when the birds need to save energy, and asks everyone to give them a wide berth and keep dogs under control. The high tide roost guide linked at the end of this post covers where to stand and how to read the tide.",
+        ],
+      },
+      {
+        heading: "Geese, Wigeon and Plovers on the Ribble",
+        body: [
+          "Natural England names the winter months as the best time to see and hear thousands of Pink-footed Geese flying in from Iceland on the Ribble Estuary, along with many thousands of Wigeon from Siberia. It says up to a quarter of a million birds use the estuary each year.",
+          "At Marshside, the RSPB says the winter skies fill with Pink-footed Geese and Wigeon. When a Kestrel or a Peregrine arrives, the big flocks of Golden Plover, Wigeon and Lapwing rise up in a panic. If the whole flock lifts at once, scan the sky for the falcon that caused it.",
+          "January is the last full month of the goose season. In its February entry the council says the wintering Pink-footed Geese begin to get restless, and that most will soon head back to Iceland, though some stay into late spring.",
+        ],
+      },
+      {
+        heading: "Egrets and Twite in Southport",
+        body: [
+          "Sefton Council says an egret roost builds up from October on the north island of Southport Marine Lake. Little Egret, Cattle Egret, Great White Egret, Spoonbill and Grey Heron can all be present.",
+          "On the beach, the council says the high-tide line between Weld Road and Fairways in Southport is used by Twite, a scarce upland species and a prized winter visitor to this coast. It asks for the seed-rich debris along that line to be left alone for them. The RSPB describes Twite as a small brown finch, close to the Linnet but with a shorter tail and a stubbier bill, and gives its UK conservation status as Red.",
+        ],
+      },
+      {
+        heading: "Whooper Swans at Martin Mere",
+        body: [
+          "Inland, WWT Martin Mere lists Whooper Swans among its winter star species, alongside Starlings, Brambling and Willow Tits. Its swan feeds at 3pm are the time to see the swans up close, and WWT suggests looking among them for Shelduck, Wigeon, Pintail, Ruff and Black-tailed Godwits.",
+        ],
+      },
+      {
+        heading: "In the Dunes, Parks and Gardens",
+        body: [
+          "If the weather is mild, the council says, snowdrops start to appear in January. Robins and Wrens are singing, and foxes are calling as their mating season gets under way.",
+          "Most reptiles and amphibians are hibernating, but the council notes that some are already active, so leave ponds and flooded areas undisturbed. Its November entry says Sand Lizards and Natterjack Toads hibernate in the frontal dunes, and asks people not to dig in the frontal dunes from Hightown to Birkdale.",
+          "Winter is when Green Sefton cuts back invasive scrub on the coast and uses conservation grazing, with Belted Galloway cattle and Herdwick sheep. Where livestock is grazing, the council asks you not to disturb it, and to keep dogs on a lead and under close control.",
+        ],
+      },
+      {
+        heading: "Where to Go in January",
+        body: [
+          "Marshside RSPB: the car park is open from 8.30am to 4pm until 1 March and is locked outside those hours. Parking is £1.50 for up to two hours and £3 for longer, and RSPB members and Blue Badge holders park free. Dogs must be on leads, and only assistance dogs are allowed in the hides.",
+          "Marshside on Sunday 10 January 2027: the RSPB says the Southport Half Marathon will close the Coastal Road (Marine Drive) between Shore Road and Marshside Road from 8.30am to 12 noon. You can still reach the car park along Marshside Road, or from the north end of Marine Drive via the Plough Roundabout on the A565, and the reserve stays open on foot.",
+          "Hesketh Out Marsh RSPB: open daily from 8am to 6pm, or until dusk if earlier. A wide, surfaced nature trail leads 500m to Karen's Viewpoint, a viewing platform. Dogs are allowed on the public footpaths and bridleways only, on a lead.",
+          "The shore from Ainsdale to Birkdale, and at Formby and Hightown: the wader roosts over high tide. Check the tide before you go and stay well back from the birds.",
+          "Seaforth Nature Reserve: the Wildlife Trust lists Teal, Pochard, Tufted Duck, Goldeneye and Scaup on the lagoons in winter, with waders including Redshank, Oystercatcher, Ringed Plover, Dunlin and Curlew. The reserve is inside the Port of Liverpool, so you need a day pass: request one through the Wildlife Trust, with a week's notice if you can.",
+        ],
+      },
+    ],
+    tags: ["January", "winter birds", "waders", "Marshside", "pink-footed geese", "twite", "whooper swan", "seasonal watching"],
+    relatedLinks: [
+      { label: "High Tide Wader Roosts on the Sefton Coast", href: "/blog/high-tide-wader-roosts-sefton-coast", description: "Where the winter roosts form, how the tide drives them and how to watch without disturbing them." },
+      { label: "Wildlife Calendar: January", href: "/seasonal/month-by-month#january", description: "The month-by-month calendar, with the source for each season." },
+      { label: "Pink-Footed Geese at Marshside", href: "/blog/pink-footed-geese-sefton-coast", description: "When and where to watch the goose roost flights at Marshside RSPB." },
+      { label: "Marshside RSPB Guide", href: "/nature/marshside-rspb", description: "Getting there, parking, the hides and paths, and what is seen by season." },
+    ],
+  },
+
+  {
+    slug: "high-tide-wader-roosts-sefton-coast",
+    category: "seasonal-watching",
+    categoryLabel: "Seasonal Watching",
+    title: "High Tide Wader Roosts on the Sefton Coast: Where and When to Watch",
+    date: "2026-12-20",
+    metaDescription: "Knot, Bar-tailed Godwit, Grey Plover and Oystercatcher gather in high tide roosts on the Sefton Coast each winter. Where they form and how to watch them.",
+    heroLocalSrc: "/images/reserves/marshside/viewpoint-coastal-view.jpg",
+    heroAlt: "Timber viewing screens and a bench on the path at RSPB Marshside, with flooded marsh and a few ducks on the left and a grassy bank and path on the right, under a cloudy sky",
+    heroCaption: "Viewing screens on the path at RSPB Marshside. The reserve has a hide, a viewing platform and screens for watching the marsh.",
+    intro: "When the tide comes in over the sand and mud of the Sefton Coast, the waders feeding there run out of room. They gather in tight flocks on whatever ground stays dry and wait for the water to fall. These gatherings are high tide roosts. From October, when Sefton Council says the winter roosts start to build, to February, when it says they are still large, they hold some of the biggest flocks of birds on this coast. They are also easily disturbed.",
+    sections: [
+      {
+        heading: "Why the Roosts Matter",
+        body: [
+          "The Sefton Coast SSSI citation describes the coast's intertidal mud and sandflats as part of an internationally important site for birds, providing feeding grounds and roosts for many species of waders and wildfowl. In winter the site supports internationally important numbers of Grey Plover, Knot, Sanderling and Bar-tailed Godwit, and nationally important numbers of Oystercatcher and Dunlin.",
+          "The shore is also part of the Ribble and Alt Estuaries Special Protection Area, which overlaps the Sefton Coast and Ribble Estuary SSSIs and lists all six of those waders among its wintering birds. Natural England describes the Ribble as a service station for birds on the East Atlantic flyway, the migration route that links Greenland and Siberia with the coasts of Europe and Africa, and says up to a quarter of a million birds use the estuary each year.",
+          "Roosting is about saving energy. The government factsheet for the Special Protection Area records concerns that beach recreation disturbs roosting flocks, and notes that disturbance affects the birds' energy and their chances of survival, especially in winter. Sefton Council makes the same point: the birds need to conserve energy, above all in low temperatures and high winds.",
+        ],
+      },
+      {
+        heading: "The Birds in the Roost",
+        body: [
+          "Knot: the RSPB describes a dumpy, stocky wader, grey above and white below in winter, about the size of a Blackbird and larger than the Dunlin it often feeds beside, with greenish legs and a bill about as long as its head. Winter flocks twist and turn, flashing their pale underwings. The BTO says Britain's wintering Knot come mostly from Iceland, Greenland and the Canadian Arctic, and that the UK holds 80% of the Greenland and Canadian breeding population in winter.",
+          "Bar-tailed Godwit: the RSPB describes a long-billed, long-legged wader, grey-brown in winter. The BTO adds that the bill is very slightly upturned and pink at the base. In flight the RSPB says it shows a white patch running from the rump up the back to a point. It breeds in the Arctic of Scandinavia and Siberia, and the RSPB names the Ribble among the large estuaries that hold the biggest numbers. The BTO notes that UK numbers have fallen since a peak in the early 2000s.",
+          "Grey Plover: browny-grey in winter, with a white rump and, in flight, black armpits that give it away. Like most plovers it stands upright and feeds in runs and sudden stops. The RSPB says it is usually seen in small numbers, but that flocks can form at high tide. The BTO says it breeds in the far north of Siberia.",
+          "Oystercatcher: black and white, with an orange-red bill, reddish-pink legs and a loud 'kleep' call. The RSPB says birds that breed in Norway, Iceland and the Netherlands join Britain's own in October, and that birds from Scotland and Iceland winter in the west of the UK. Through the colder months they eat cockles and mussels.",
+          "Sanderling and Dunlin: Sanderling, the small pale wader that runs at the edge of the waves, has its own guide on this site. The BTO calls Dunlin Britain's most numerous small wader on the coast in winter, and says its long, slightly curved bill helps identify it.",
+        ],
+      },
+      {
+        heading: "Where the Roosts Form",
+        body: [
+          "Sefton Council says the winter roosts of waders and gulls start to build in October, especially between Ainsdale and Birkdale, and that by December the roosts of Knot, godwits, Sanderling and Dunlin are well established. In its spring entry the council names three key roost areas: between Ainsdale and Birkdale off the Green Beach, from Albert Road to the Alt at Formby, and the sandbanks off Hightown north of Hall Road.",
+          "At Formby, Natural England says the shore at Cabin Hill National Nature Reserve provides feeding and roosting grounds for migrating and wintering birds, including Knot, Grey Plover and Bar-tailed Godwit. The nearest station is Formby, and the nearest car park is on the beach front, 1.5km to the north.",
+          "On the Ribble, Natural England counts fifteen species of wading birds along the shoreline, from the Oystercatcher down to the sparrow-sized Dunlin. A footpath runs for over 12km along the flood embankment from RSPB Marshside to Hesketh Out Marsh, with views over the saltmarsh. Access to the marsh itself is limited to public rights of way, because the saltmarsh and mudflats are dangerous and fragile.",
+          "At the mouth of the Mersey, the Wildlife Trust describes Seaforth Nature Reserve as a major roosting site for waders, seabirds, ducks and small birds, with 38 wader species recorded. It sits inside the Port of Liverpool, so you need a day pass: request one through the Wildlife Trust, ideally a week ahead.",
+        ],
+      },
+      {
+        heading: "Reading the Tide",
+        body: [
+          "The roost is a high tide event. The BTO says of Bar-tailed Godwits that the tideline is the best place to watch them feeding, and that at high tide they gather in tight flocks to roost. The RSPB says the same tide brings Grey Plovers together in flocks. As the water rises, the feeding birds are pushed up the shore, so a rising tide lets you watch them come in without going near the roost itself.",
+          "Check the time of high water before you set out. ADMIRALTY's EasyTide site gives tide times for the next seven days, and Natural England's advice for the Ainsdale coast is to check the local tide timetable before heading onto the beach. Sefton Council adds that beach car parks may be closed on high tides.",
+          "Weather matters as well as the tide. The council says the roosts are most easily disturbed at high tide and in bad weather, and its January entry notes that stormy weather can bring more food onto the shoreline.",
+        ],
+      },
+      {
+        heading: "Watching Without Disturbing Them",
+        body: [
+          "Sefton Council's message for the winter roosts is Give Birds A Break: give them a wide berth, and keep dogs and horses well away. Its rule of thumb for birds on the shore in spring is just as useful in winter: if they run or fly ahead of you, you are too close.",
+          "The factsheet for the Special Protection Area names the activities raised as concerns for roosting flocks on this coast: beach recreation, motorsports such as 4x4s, quad bikes and scrambler bikes, and low-flying microlight aircraft.",
+          "In practice, pick your spot before the tide peaks, at the top of the beach or on a path above it, and let the birds come to you. Stand still, and use binoculars or a telescope rather than walking closer. If you have a dog with you, keep it on a lead well away from the roost.",
+        ],
+      },
+    ],
+    tags: ["high tide roost", "waders", "knot", "bar-tailed godwit", "grey plover", "oystercatcher", "winter birds", "sefton coast"],
+    relatedLinks: [
+      { label: "January Wildlife on the Sefton Coast", href: "/blog/january-wildlife-sefton-coast", description: "What else to look for on the coast this month, and where to go." },
+      { label: "Sanderling on the Sefton Coast", href: "/blog/sanderling-sefton-coast", description: "The small pale wader that chases the waves on winter beaches." },
+      { label: "Birkdale Green Beach Guide", href: "/nature/birkdale-green-beach", description: "Getting to the Green Beach and the Sandhills reserve, the wader roosts and the dog rules." },
+      { label: "Knot Species Profile", href: "/birds/knot", description: "Identification, status and where to see Knot on the Sefton Coast." },
+    ],
+  },
+
+  {
     slug: "sanderling-sefton-coast",
     category: "species-spotlight",
     categoryLabel: "Species Spotlight",
