@@ -39,3 +39,10 @@ Image: `/images/reserves/marshside/junction-viewpoint-bench.jpg`, the site's own
 Not used: Big Garden Birdwatch 2027 (the RSPB page showed no dates).
 
 Image: `/images/reserves/marshside/redshank-road-sign.jpg`, the site's own photo, not a post lead before. The sign prints SD 353204.
+
+## Added after the independent read (28 December 2026)
+
+- https://www.rspb.org.uk/days-out/reserves/hesketh-out-marsh/opening-times : the reserve is open 24 hours; 8am to 6pm or dusk is the car park.
+- RSPB Marsh Harrier page: around 700 breeding pairs in the UK.
+- RSPB Marshside page: Southport Half Marathon, Sunday 10 January 2027, Marine Drive closed 8.30am to noon between Shore Road and Marshside Road.
+- https://sefton.gov.uk/schools-learning/school-term-and-holidays : half term 15 to 19 February 2027.
