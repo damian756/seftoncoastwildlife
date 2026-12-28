@@ -213,6 +213,7 @@ export const BLOG_POSTS: BlogPost[] = [
     categoryLabel: "Seasonal Watching",
     title: "January Wildlife on the Sefton Coast: What to Look For",
     date: "2026-12-20",
+    dateModified: "2026-12-28",
     metaDescription: "January on the Sefton Coast: wader roosts at high tide, geese and wigeon on the Ribble, egrets and twite in Southport, and where to go this month.",
     heroLocalSrc: "/images/reserves/marshside/halfway-viewpoint.jpg",
     heroAlt: "A person with a camera and a dog at the RSPB Halfway Viewpoint at Marshside, looking out over flooded marsh under a cloudy sky",
@@ -260,7 +261,7 @@ export const BLOG_POSTS: BlogPost[] = [
         body: [
           "Marshside RSPB: the car park is open from 8.30am to 4pm until 1 March and is locked outside those hours. Parking is £1.50 for up to two hours and £3 for longer, and RSPB members and Blue Badge holders park free. Dogs must be on leads, and only assistance dogs are allowed in the hides.",
           "Marshside on Sunday 10 January 2027: the RSPB says the Southport Half Marathon will close the Coastal Road (Marine Drive) between Shore Road and Marshside Road from 8.30am to 12 noon. You can still reach the car park along Marshside Road, or from the north end of Marine Drive via the Plough Roundabout on the A565, and the reserve stays open on foot.",
-          "Hesketh Out Marsh RSPB: open daily from 8am to 6pm, or until dusk if earlier. A wide, surfaced nature trail leads 500m to Karen's Viewpoint, a viewing platform. Dogs are allowed on the public footpaths and bridleways only, on a lead.",
+          "Hesketh Out Marsh RSPB: the reserve is always open, and its car park is open daily from 8am to 6pm, or until dusk if earlier. A wide, surfaced nature trail leads 500m to Karen's Viewpoint, a viewing platform. Dogs are allowed on the public footpaths and bridleways only, on a lead.",
           "The shore from Ainsdale to Birkdale, and at Formby and Hightown: the wader roosts over high tide. Check the tide before you go and stay well back from the birds.",
           "Seaforth Nature Reserve: the Wildlife Trust lists Teal, Pochard, Tufted Duck, Goldeneye and Scaup on the lagoons in winter, with waders including Redshank, Oystercatcher, Ringed Plover, Dunlin and Curlew. The reserve is inside the Port of Liverpool, so you need a day pass: request one through the Wildlife Trust, with a week's notice if you can.",
         ],
