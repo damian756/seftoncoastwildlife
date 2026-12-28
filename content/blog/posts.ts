@@ -89,7 +89,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Marsh Harrier",
         body: [
           "This is the largest of the harriers. It holds its wings in a V too, but it is heavier and broader in the wing than a Hen Harrier and has no white on the rump. Females and young birds are dark brown, and the female has a creamy head. Males have three-coloured wings: brown near the body, then grey, then black at the\u00a0tips.",
-          "Marsh Harriers used to be summer visitors that left for Africa in autumn. The RSPB says many now stay, and that they have become a regular winter sight on estuaries and marshes. The recovery is recent. The BTO records that the UK was down to a single pair in 1971, and that just over 400 pairs a year were reported between 2015 and\u00a02019.",
+          "Marsh Harriers used to be summer visitors that left for Africa in autumn. The RSPB says many now stay, and that they have become a regular winter sight on estuaries and marshes. The recovery is recent. The BTO records that the UK was down to a single pair in 1971, and the RSPB now puts it at around 700\u00a0pairs.",
         ],
       },
       {
@@ -117,10 +117,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Where and When to Watch",
         body: [
-          "RSPB Marshside, Marine Drive, Southport: the viewpoints and screens look out over the marsh, and entry is free. The car park costs £1.50 for up to two hours or £3 for longer, and is free for RSPB members and Blue Badge holders. Until 1 March it closes at 4pm and is locked, so do not leave your car there if you plan to stay until\u00a0dusk.",
-          "RSPB Hesketh Out Marsh, Dib Road, Hesketh Bank, PR4 6XQ: open daily from 8am to 6pm, or until dusk if that is earlier. A surfaced trail of 500 metres leads to a viewing platform called Karen's Viewpoint. Dib Road has many large potholes, the car park has no lights and there are no\u00a0toilets.",
+          "RSPB Marshside, Marine Drive, Southport: the viewpoints and screens look out over the marsh, and entry is free. The car park costs £1.50 for up to two hours or £3 for longer, and is free for RSPB members and Blue Badge holders. Until 1 March it closes at 4pm and is locked, so do not leave your car there if you plan to stay until dusk. On Sunday 10 January 2027 the Southport Half Marathon closes Marine Drive between Shore Road and Marshside Road from 8.30am to noon. You can still reach the car park along Marshside Road or from the north\u00a0end.",
+          "RSPB Hesketh Out Marsh, Dib Road, Hesketh Bank, PR4 6XQ: the reserve is always open, and the car park opens from 8am to 6pm, or until dusk if that is earlier. A surfaced trail of 500 metres leads to a viewing platform called Karen's Viewpoint. Dib Road has many large potholes, the car park has no lights and there are no\u00a0toilets.",
           "The flood bank between the two: Natural England describes a footpath of more than 12km along the embankment from Marshside, past Crossens and Hundred End, to Hesketh Out Marsh, with good views of the\u00a0saltmarsh.",
-          "The last two hours of daylight are worth waiting for if you hope to see harriers, because that is when they start to come in to roost. Stand still, scan slowly along the horizon, and watch what the flocks are\u00a0doing.",
+          "Late afternoon into dusk is the time to wait for if you hope to see harriers, because that is when they come in to roost. Stand still, scan slowly along the horizon, and watch what the flocks are\u00a0doing.",
         ],
       },
       {
@@ -186,7 +186,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "For Schools: Big Schools' Birdwatch 2027",
         body: [
-          "The RSPB's Big Schools' Birdwatch runs from Monday 4 January to Monday 22 February 2027. A teacher registers the class, picks any hour in that time, and the pupils count the birds that visit the school grounds. Results go in online by 22\u00a0February.",
+          "The RSPB's Big Schools' Birdwatch runs from Monday 4 January to Monday 22 February 2027. A teacher registers the class, picks any hour in that time, and the pupils count the birds that visit the school grounds. Results go in online by 22 February. Sefton schools have half term from 15 to 19 February, so aim to finish by Friday 12\u00a0February.",
           "The RSPB has free resources for early years, primary and secondary. They include survey sheets, a presentation to introduce the count, and new maths materials that use national results from earlier years. A count of nothing at all is still a result, and the RSPB wants to hear about\u00a0it.",
           "For other subjects, Merseyside BioBank has recording sheets for birds, insects, fungi, mammals, amphibians and plants. Each covers common, easily recognised species with a photo and tips on telling them apart, which suits a walk around the grounds or a trip to the\u00a0dunes.",
         ],
