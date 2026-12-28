@@ -58,6 +58,156 @@ export const BLOG_CATEGORIES: Record<BlogCategory, { label: string; description:
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "winter-birds-of-prey-ribble-marshes",
+    category: "seasonal-watching",
+    categoryLabel: "Seasonal Watching",
+    title: "Winter Birds of Prey at Marshside and Hesketh Out Marsh",
+    date: "2026-12-28",
+    metaDescription: "Hen Harrier, Marsh Harrier, Merlin and Peregrine hunt the Ribble marshes near Southport in winter. How to tell them apart, where to stand and when to go.",
+    heroLocalSrc: "/images/reserves/marshside/junction-viewpoint-bench.jpg",
+    heroAlt: "A wooden bench at the Junction Viewpoint at RSPB Marshside, facing a wide stretch of marsh under a pale grey sky",
+    heroCaption: "The bench at the Junction Viewpoint, RSPB Marshside. A wide view over the marsh is the place to start looking.",
+    intro: "In winter the marshes north of Southport hold huge flocks of ducks, geese and waders, and the birds of prey that hunt them. Hen Harriers, Marsh Harriers, Merlins and Peregrines all come down to coastal marshes at this time of year. This guide covers how to tell the four apart, where to stand and what time of day to\u00a0go.",
+    sections: [
+      {
+        heading: "Why They Come to the Marsh",
+        body: [
+          "The RSPB explains the pattern simply. Coastal marshes give shelter and food to large numbers of birds in the colder months, and that draws in the predators. Several of them have spent the summer in the\u00a0uplands.",
+          "The Ribble is one of the biggest of these gatherings. Natural England says up to a quarter of a million birds use the estuary each year. At RSPB Marshside, flocks of Golden Plover, Wigeon and Lapwing go up in a panic when a Kestrel or a Peregrine arrives. A whole flock taking off at once is often the first sign that a hunter is\u00a0about.",
+          "The RSPB names Hesketh Out Marsh, along the coast from Marshside, as a place to see wintering Hen Harriers, Marsh Harriers and\u00a0Merlins.",
+        ],
+      },
+      {
+        heading: "Hen Harrier",
+        body: [
+          "Look for a slim bird gliding low over the marsh with its wings held in a shallow V. The male is pale grey with black wing tips. The female is brown, with bars on her tail. Both have a clear white patch on the rump, and that is the mark to check\u00a0first.",
+          "Hen Harriers nest on upland moors and leave them in winter for low ground and the coast. They feed mainly on voles and Meadow Pipits. Only a handful of pairs still nest in England, where the RSPB says the species has been heavily persecuted, and its UK conservation status is\u00a0Red.",
+          "The BTO says they gather in winter roosts at traditional sites. Birds come in from late afternoon until dusk and leave at first\u00a0light.",
+        ],
+      },
+      {
+        heading: "Marsh Harrier",
+        body: [
+          "This is the largest of the harriers. It holds its wings in a V too, but it is heavier and broader in the wing than a Hen Harrier and has no white on the rump. Females and young birds are dark brown, and the female has a creamy head. Males have three-coloured wings: brown near the body, then grey, then black at the\u00a0tips.",
+          "Marsh Harriers used to be summer visitors that left for Africa in autumn. The RSPB says many now stay, and that they have become a regular winter sight on estuaries and marshes. The recovery is recent. The BTO records that the UK was down to a single pair in 1971, and that just over 400 pairs a year were reported between 2015 and\u00a02019.",
+        ],
+      },
+      {
+        heading: "Merlin",
+        body: [
+          "The Merlin is the UK's smallest bird of prey. A male is not much bigger than a Blackbird. It is a compact falcon with pointed wings and a square-ended tail, and it flies fast, with quick wingbeats and short glides. Males are blue-grey above and rusty below. Females and young birds are\u00a0brown.",
+          "It breeds in the uplands and winters on farmland and coastal marshes, where it hunts small birds such as Meadow Pipits. Most of Iceland's Merlins come to join ours for the winter. The UK conservation status is\u00a0Red.",
+        ],
+      },
+      {
+        heading: "Peregrine",
+        body: [
+          "The Peregrine is a large, powerful falcon, blue-grey above and pale below, with a dark hood and a black moustache mark on white cheeks. In flight the wings are broad where they meet the body and taper to a sharp point. On the marsh it hunts ducks and wading\u00a0birds.",
+          "Peregrines were at a low point in the 1960s because of persecution and pesticides. They have since recovered, and the UK conservation status is\u00a0Green.",
+        ],
+      },
+      {
+        heading: "Telling Them Apart",
+        body: [
+          "Gliding low with wings raised in a V: a harrier. Now look for the rump. White means Hen Harrier, and no white means Marsh\u00a0Harrier.",
+          "Pointed wings and fast flight: a falcon. If it is tiny and chasing small birds, think Merlin. If it is big and has sent the whole marsh into the air, think\u00a0Peregrine.",
+          "Hanging still in the air over the grass: a Kestrel. Pale brown, long-winged and hunting by day: it may be a Short-eared Owl, which has its own guide\u00a0below.",
+        ],
+      },
+      {
+        heading: "Where and When to Watch",
+        body: [
+          "RSPB Marshside, Marine Drive, Southport: the viewpoints and screens look out over the marsh, and entry is free. The car park costs £1.50 for up to two hours or £3 for longer, and is free for RSPB members and Blue Badge holders. Until 1 March it closes at 4pm and is locked, so do not leave your car there if you plan to stay until\u00a0dusk.",
+          "RSPB Hesketh Out Marsh, Dib Road, Hesketh Bank, PR4 6XQ: open daily from 8am to 6pm, or until dusk if that is earlier. A surfaced trail of 500 metres leads to a viewing platform called Karen's Viewpoint. Dib Road has many large potholes, the car park has no lights and there are no\u00a0toilets.",
+          "The flood bank between the two: Natural England describes a footpath of more than 12km along the embankment from Marshside, past Crossens and Hundred End, to Hesketh Out Marsh, with good views of the\u00a0saltmarsh.",
+          "The last two hours of daylight are worth waiting for if you hope to see harriers, because that is when they start to come in to roost. Stand still, scan slowly along the horizon, and watch what the flocks are\u00a0doing.",
+        ],
+      },
+      {
+        heading: "Give Them Room",
+        body: [
+          "The saltmarsh is dangerous to walk on, and Natural England limits access to the public rights of way. Stay on the paths and at the viewpoints, keep dogs on a lead, and do not try to get closer to a bird on the ground or to a roost. All four species are protected under Schedule 1 of the Wildlife and Countryside\u00a0Act.",
+          "Records of these birds are useful, above all with a date, a place and a count. The recording guide below explains where to send\u00a0them.",
+        ],
+      },
+    ],
+    tags: ["birds of prey", "Hen Harrier", "Marsh Harrier", "Merlin", "Peregrine", "Marshside", "Hesketh Out Marsh", "winter birds"],
+    relatedLinks: [
+      { label: "How to Record Wildlife on the Sefton Coast", href: "/blog/how-to-record-wildlife-sefton-coast", description: "What to write down and where to send it, for birdwatchers and schools." },
+      { label: "Short-eared Owl at Marshside", href: "/blog/short-eared-owl-marshside", description: "The day-flying owl that hunts the same marshes in winter." },
+      { label: "Hesketh Out Marsh Guide", href: "/nature/hesketh-out-marsh", description: "Getting there, the viewpoint and how the marsh was made." },
+      { label: "Marshside RSPB Guide", href: "/nature/marshside-rspb", description: "Viewpoints, hides, parking and what to see through the year." },
+    ],
+  },
+  {
+    slug: "how-to-record-wildlife-sefton-coast",
+    category: "conservation",
+    categoryLabel: "Conservation",
+    title: "How to Record Wildlife on the Sefton Coast",
+    date: "2026-12-28",
+    metaDescription: "Where to send wildlife sightings from Sefton: iRecord, Merseyside BioBank, BirdTrack and the county bird recorder, plus Big Schools' Birdwatch 2027 dates.",
+    heroLocalSrc: "/images/reserves/marshside/redshank-road-sign.jpg",
+    heroAlt: "RSPB sign at Marshside reading Redshank Road, grid reference SD 353204, with safety symbols below",
+    heroCaption: "This RSPB sign at Marshside prints its own grid reference, SD 353204. A record needs a place that exact.",
+    intro: "A note of what you saw, where and when can help to protect a site or show that a species is moving. It is free to send. This guide explains what to write down, which organisation wants which record in Sefton, and how a class can take part in Big Schools' Birdwatch in early\u00a02027.",
+    sections: [
+      {
+        heading: "Why Your Sighting Matters",
+        body: [
+          "The Wildlife Trust for Lancashire, Manchester and North Merseyside says records sent to a local record centre are used to inform decisions, support research and education, and feed into local\u00a0planning.",
+          "The record centre for this coast is Merseyside BioBank. It covers Sefton, Liverpool, Knowsley and St Helens, checks the records it receives, and says its data goes directly into the local process for deciding on\u00a0development.",
+        ],
+      },
+      {
+        heading: "What to Write Down",
+        body: [
+          "The British Trust for Ornithology (BTO) gives four basics for a useful record: the species, the date, the place and the number you saw. Age, sex and direction of flight all add to\u00a0it.",
+          "Be exact about the place. A grid reference or a map pin is far more use than the name of a beach that runs for miles. Take a photo if you can do it without disturbing the animal, because it helps an expert to confirm what you\u00a0saw.",
+          "If you are not sure of the species, say so. For birds, the BTO asks people to be confident in the identification and not to rely only on apps that name a bird from its call or a\u00a0photo.",
+        ],
+      },
+      {
+        heading: "Anything That Is Not a Bird: iRecord",
+        body: [
+          "For one-off sightings, Merseyside BioBank recommends iRecord. It is a free website and app run by the Biological Records Centre, part of the UK Centre for Ecology and Hydrology. It takes any wildlife, from a beetle to a grey\u00a0seal.",
+          "iRecord runs automatic checks, and experts can review what you send. Records are shared with national recording schemes and with local record centres, so one entry reaches the people who need it. You can send a record without an account, though registering opens up more of the\u00a0site.",
+          "Merseyside BioBank also takes records by email, as a spreadsheet for longer lists, or through iNaturalist. The address is info@merseysidebiobank.org.uk.",
+        ],
+      },
+      {
+        heading: "Birds: BirdTrack and the County Recorder",
+        body: [
+          "BirdTrack is a free website and app from a partnership that includes the BTO and the RSPB. The most useful thing you can enter is a complete list: every species you saw and heard on that visit, not only the interesting ones. Counts help too, and an estimate is\u00a0fine.",
+          "Give BirdTrack permission and it passes your records to the county recorder. For birds, this coast counts as part of Lancashire and North Merseyside. The Lancashire and Cheshire Fauna Society publishes the county's annual bird report from the records sent\u00a0in.",
+          "The society lists the species that are rare enough in the county to need a written description. If you think you have found one, write down what you saw straight away and take\u00a0photos.",
+          "BirdTrack also takes records of mammals, butterflies, dragonflies, amphibians, reptiles and\u00a0orchids.",
+        ],
+      },
+      {
+        heading: "For Schools: Big Schools' Birdwatch 2027",
+        body: [
+          "The RSPB's Big Schools' Birdwatch runs from Monday 4 January to Monday 22 February 2027. A teacher registers the class, picks any hour in that time, and the pupils count the birds that visit the school grounds. Results go in online by 22\u00a0February.",
+          "The RSPB has free resources for early years, primary and secondary. They include survey sheets, a presentation to introduce the count, and new maths materials that use national results from earlier years. A count of nothing at all is still a result, and the RSPB wants to hear about\u00a0it.",
+          "For other subjects, Merseyside BioBank has recording sheets for birds, insects, fungi, mammals, amphibians and plants. Each covers common, easily recognised species with a photo and tips on telling them apart, which suits a walk around the grounds or a trip to the\u00a0dunes.",
+        ],
+      },
+      {
+        heading: "Dead or Stranded Animals",
+        body: [
+          "Report dead birds to Defra, which uses the reports to test for bird flu. The BTO asks for sightings of sick and dead birds through BirdTrack as well. Do not touch\u00a0them.",
+          "Seals, porpoises and dolphins on the beach have their own reporting lines. The guide to stranded animals below lists who to\u00a0call.",
+        ],
+      },
+    ],
+    tags: ["wildlife recording", "iRecord", "BirdTrack", "Merseyside BioBank", "Big Schools' Birdwatch", "schools", "citizen science"],
+    relatedLinks: [
+      { label: "Stranded Seals, Porpoises and Dolphins", href: "/blog/stranded-marine-animals-sefton-coast", description: "Who to call, and what to do while you wait." },
+      { label: "Winter Birds of Prey at Marshside and Hesketh Out Marsh", href: "/blog/winter-birds-of-prey-ribble-marshes", description: "Four species to look for, and where to watch from." },
+      { label: "Wildlife Calendar", href: "/seasonal/month-by-month", description: "What to look for on the Sefton Coast in each month of the year." },
+      { label: "Protected Sites on the Sefton Coast", href: "/nature/designations", description: "What each designation means, for students and researchers." },
+    ],
+  },
+  {
     slug: "january-wildlife-sefton-coast",
     category: "seasonal-watching",
     categoryLabel: "Seasonal Watching",

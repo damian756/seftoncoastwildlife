@@ -63,7 +63,7 @@ test("the advertise page has a card for every option and no old packages", () =>
 
 test("each species and seasonal post is its own space, sold at the section-sponsor price", () => {
   const eligible = BLOG_POSTS.filter(hasPostSlot);
-  assert.equal(eligible.length, 35);
+  assert.equal(eligible.length, 36);
   assert.ok(!("post-end" in AD_SLOTS), "the shared post-end space is gone");
   for (const post of eligible) {
     assert.ok(["species-spotlight", "seasonal-watching"].includes(post.category), post.slug);
